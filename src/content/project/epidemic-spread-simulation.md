@@ -3,9 +3,8 @@ title: Epidemic spread simulation modeling
 summary: A spatial take on the SEIR model, placing each individual on a grid where movement can be restricted.
 code: L1
 period: First bachelor year · 2022–2023
-order: 2
-tags: [Python, tkinter, matplotlib]
-homeTags: [Python, tkinter]
+tags: [Python, Tkinter, Matplotlib]
+homeTags: [Python, Tkinter]
 repo: https://github.com/are-dynamic-2023-g3/epidemie
 draft: false
 ---

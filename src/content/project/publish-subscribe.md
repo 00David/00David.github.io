@@ -3,7 +3,6 @@ title: Minimal Publish-Subscribe system
 summary: Component-based distributed and multi-threaded publish-subscribe system, applied to weather stations and wind turbines.
 code: M1
 period: First master year · 2025–2026
-order: 8
 tags: [Java, Java RMI, JUnit]
 homeTags: [Java, Java RMI]
 repo: https://github.com/00David/AltF4_CPS

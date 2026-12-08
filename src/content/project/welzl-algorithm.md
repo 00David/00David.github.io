@@ -3,7 +3,6 @@ title: Welzl algorithm implementation
 summary: Three implementations of the minimum enclosing circle problem, with a UI comparing their execution times.
 code: M1
 period: First master year · 2025–2026
-order: 7
 tags: [Java, Swing]
 homeTags: [Java, Swing]
 repo: https://github.com/00David/Welzl-algorithm

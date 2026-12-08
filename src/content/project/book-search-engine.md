@@ -3,7 +3,6 @@ title: GutenDAAR — A book search engine
 summary: Web/mobile search engine over a library of Gutenberg books, with regex search and graph-based ranking
 code: M2
 period: Second master year · 2026–2027
-order: 13
 tags:
     [
         TypeScript,

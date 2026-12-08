@@ -3,7 +3,6 @@ title: Adaptive Huffman coding implementation
 summary: Compression and decompression of text files with adaptive Huffman coding, with per-run statistics.
 code: M1
 period: First master year · 2025–2026
-order: 6
 tags: [Python]
 homeTags: [Python]
 repo: https://github.com/00David/Huffman-dynamique

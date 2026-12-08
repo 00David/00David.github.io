@@ -14,7 +14,7 @@ export function tagHref(tag: string): string {
     return `/project/tag/${tagSlug(tag)}`;
 }
 
-// Alphabetical, ignoring case: "matplotlib" sorts between "Java RMI" and "React".
+// Alphabetical, ignoring case: "pandas" sorts between "NumPy" and "React".
 export function compareTags(a: string, b: string): number {
     return a.localeCompare(b, 'en', { sensitivity: 'base' });
 }

@@ -1,12 +1,10 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProjectRow from '@/components/ProjectRow.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
+import { getProjects } from '@/utils/projects';
 
-const allProjects = (await getCollection('project', ({ data }) => !data.draft)).sort(
-    (a, b) => b.data.order - a.data.order,
-);
+const allProjects = await getProjects();
 ---
 
 <BaseLayout

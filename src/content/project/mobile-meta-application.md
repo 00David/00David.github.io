@@ -3,7 +3,6 @@ title: Mobile meta-application
 summary: Mobile application dynamically configured by a JSON, avoiding mobile store re-publication
 code: M2
 period: Second master year · 2026–2027
-order: 13
 tags: [Dart, Flutter, Firebase, Python, MCP, GitHub Actions]
 homeTags: [Flutter, Firebase, Python, MCP]
 draft: false

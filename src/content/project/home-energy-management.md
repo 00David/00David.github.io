@@ -3,7 +3,6 @@ title: Autonomous home energy management system
 summary: Component-based home energy manager driving appliances and batteries.
 code: M2
 period: Second master year · 2026–2027
-order: 12
 tags: [Java, Javassist, JUnit]
 homeTags: [Java, Javassist]
 draft: false

@@ -1,13 +1,12 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import ProjectRow from '@/components/ProjectRow.astro';
 import SectionHeading from '@/components/SectionHeading.astro';
 import { SITE } from '@/site.config';
+import { getFeaturedProjects, getProjects } from '@/utils/projects';
 
-const allProjects = await getCollection('project', ({ data }) => !data.draft);
-const sortedProjects = [...allProjects].sort((a, b) => b.data.order - a.data.order);
-const selected = sortedProjects.slice(0, SITE.nbLastProjects);
+const allProjects = await getProjects();
+const selected = await getFeaturedProjects();
 ---
 
 <BaseLayout title={SITE.name}>
@@ -28,7 +27,7 @@ const selected = sortedProjects.slice(0, SITE.nbLastProjects);
     </section>
 
     <section id="project" class="mx-auto max-w-3xl px-6 pb-20">
-        <SectionHeading eyebrow="Last projects" count={undefined} />
+        <SectionHeading eyebrow="Main projects" count={undefined} />
         <div>
             {selected.map((entry) => <ProjectRow entry={entry} />)}
         </div>

@@ -14,16 +14,17 @@ title: Project name
 summary: One sentence, 160 characters max.
 code: M1 # short badge shown in listings
 period: First master year · 2025–2026
-order: 10 # sort key, descending — the biggest number is the most recent
 tags: [Python, Flask]
 url: https://example.org # optional, live site
 repo: https://github.com/... # optional, source code
-featured: false
 draft: false
 ---
 ```
 
-The filename becomes the URL: `issue.md` is served at `/project/issue`.
+The filename is the project's id and becomes its URL: `issue.md` is served at
+`/project/issue`. Add the new id to `PROJECT_ORDER` in `src/site.config.ts` (the order of
+every listing; the build fails if a published project is missing), and to
+`FEATURED_PROJECTS` to show it on the homepage.
 
 Site-wide copy (name, tagline, links) lives in `src/site.config.ts`.
 

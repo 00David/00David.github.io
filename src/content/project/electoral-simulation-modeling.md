@@ -3,9 +3,8 @@ title: Electoral simulation modeling
 summary: A simulation of electoral models applied to voters and candidates placed on a political spectrum quadrant.
 code: L2
 period: Second bachelor year · 2023–2024
-order: 3
-tags: [Python, customtkinter, matplotlib, pytest]
-homeTags: [Python, customtkinter]
+tags: [Python, CustomTkinter, Matplotlib, pytest]
+homeTags: [Python, CustomTkinter]
 draft: false
 ---
 

@@ -3,17 +3,50 @@
 export const SITE = {
     name: 'David Vadimon',
     role: 'Software engineering student at Sorbonne University, France',
-    tagline: 'Here are some of my main projects done so far.',
+    tagline: 'Here are some of my projects done so far.',
     description:
         'Projects built by me while studying software engineering at Sorbonne University — web applications, algorithms and simulations.',
     status: 'Currently studying software engineering · Sorbonne University, France',
-    nbLastProjects: 5,
     social: [
         { label: 'GitHub', href: 'https://github.com/00David' },
         { label: 'LinkedIn', href: 'https://www.linkedin.com/in/david-vadimon' },
     ],
     locale: 'en',
 } as const;
+
+// Projects are named by id: the Markdown filename without `.md`, e.g.
+// src/content/project/ppr.md -> "ppr" (also its URL, /project/ppr).
+
+// Every project, in the order used by all listings (projects page, tag and
+// year pages, About). Each published project must appear here once; the build
+// fails otherwise. Drafts may be left out.
+export const PROJECT_ORDER = [
+    'book-search-engine',
+    'home-energy-management',
+    'ppr',
+    'mobile-meta-application',
+    'issue',
+    'lipid-droplets-characterization',
+    'publish-subscribe',
+    'xenon-2-megablast',
+    'welzl-algorithm',
+    'adaptive-huffman-coding',
+    'web-application-containerization',
+    'organiz-asso',
+    'electoral-simulation-modeling',
+    'epidemic-spread-simulation',
+    'morse-french-translator',
+] as const;
+
+// Projects shown on the homepage, in this order.
+export const FEATURED_PROJECTS = [
+    'book-search-engine',
+    'home-energy-management',
+    'ppr',
+    'issue',
+    'lipid-droplets-characterization',
+    'publish-subscribe',
+] as const;
 
 export const NAV_LINKS = [
     { label: 'Projects', href: '/project' },
@@ -36,14 +69,18 @@ export const TAG_CATEGORIES = [
     {
         label: 'Libraries',
         tags: [
-            'customtkinter',
+            'CustomTkinter',
             'Gloss',
             'Java RMI',
             'Javassist',
-            'matplotlib',
+            'Matplotlib',
+            'NetworkX',
+            'NumPy',
+            'pandas',
             'React',
+            'SciPy',
             'Swing',
-            'tkinter',
+            'Tkinter',
         ],
     },
     { label: 'Databases', tags: ['MongoDB', 'PostgreSQL', 'SQLite'] },

@@ -1,23 +1,19 @@
 ---
-import { getCollection } from 'astro:content';
 import BaseLayout from '@/layouts/BaseLayout.astro';
 import { SITE } from '@/site.config';
 import { groupTags, tagHref } from '@/utils/tags';
 import { yearHref } from '@/utils/years';
+import { getProjects } from '@/utils/projects';
 
-const allProjects = await getCollection('project', ({ data }) => !data.draft);
+const allProjects = await getProjects();
 
 // Every distinct technology used across the projects, grouped by TAG_CATEGORIES.
 const toolGroups = groupTags(allProjects.flatMap((entry) => entry.data.tags));
 
-// One entry per academic year, most recent first.
-const years = [
-    ...new Map(
-        [...allProjects]
-            .sort((a, b) => b.data.order - a.data.order)
-            .map((e) => [e.data.code, e.data.period]),
-    ),
-].map(([code, period]) => ({ code, period }));
+// One entry per academic year, in order of first appearance in PROJECT_ORDER.
+const years = [...new Map(allProjects.map((e) => [e.data.code, e.data.period]))].map(
+    ([code, period]) => ({ code, period }),
+);
 ---
 
 <BaseLayout title="About" description={`A bit about ${SITE.name} and the projects on this site.`}>
